@@ -1,0 +1,27 @@
+{
+  "description": "PII样本数据示例（用于测试）",
+  "samples": [
+    {
+      "username": "zhangsan",
+      "phone": "13812345678",
+      "email": "zhangsan@example.com",
+      "birthday": "1990-01-01",
+      "id_card": "110101199001011234"
+    },
+    {
+      "username": "lisi",
+      "phone": "13987654321",
+      "email": "lisi@example.com",
+      "birthday": "1995-06-15",
+      "id_card": "110101199506151234"
+    },
+    {
+      "username": "admin",
+      "phone": "13711111111",
+      "email": "admin@example.com",
+      "birthday": "1985-12-25",
+      "id_card": "110101198512251234"
+    }
+  ]
+}
+

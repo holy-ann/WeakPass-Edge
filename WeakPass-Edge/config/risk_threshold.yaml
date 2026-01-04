@@ -1,0 +1,38 @@
+# 风险评分阈值配置
+# 评分越高，风险越大（0-100分）
+
+risk_levels:
+  low:
+    min: 0
+    max: 30
+    description: "低风险"
+  
+  medium:
+    min: 31
+    max: 60
+    description: "中风险"
+  
+  high:
+    min: 61
+    max: 80
+    description: "高风险"
+  
+  critical:
+    min: 81
+    max: 100
+    description: "极高风险"
+
+# 各维度评估器权重配置
+weights:
+  structure: 0.25
+  pii: 0.30
+  leakage: 0.30
+  reuse: 0.15
+
+# 各维度最大分值
+max_scores:
+  structure: 100
+  pii: 100
+  leakage: 100
+  reuse: 100
+

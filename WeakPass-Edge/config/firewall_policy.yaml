@@ -1,0 +1,30 @@
+# 防火墙策略映射配置
+# 风险等级 -> 防火墙动作
+
+policies:
+  low:
+    action: "allow"
+    description: "允许访问"
+    rate_limit: null
+    log_level: "info"
+  
+  medium:
+    action: "allow_with_monitor"
+    description: "允许访问但加强监控"
+    rate_limit: 100  # 每分钟请求数
+    log_level: "warning"
+  
+  high:
+    action: "rate_limit"
+    description: "限制访问速率"
+    rate_limit: 10  # 每分钟请求数
+    log_level: "warning"
+    block_duration: null
+  
+  critical:
+    action: "block"
+    description: "阻断访问"
+    rate_limit: 0
+    log_level: "error"
+    block_duration: 3600  # 秒，1小时
+
